@@ -96,4 +96,4 @@ Then open a pull request on GitHub comparing your branch to `main`.
 
 ## License
 
-This project was built for educational purposes as part of a university course assignment.
+This project was built for educational purposes as part of NCAIR course assignment.
